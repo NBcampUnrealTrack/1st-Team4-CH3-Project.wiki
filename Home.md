@@ -9,17 +9,17 @@
 
 타입 이름 | 내용
 -- | --
-Update| 해당 파일의 새로운 기능에 대한 커밋
-Add| 없던 파일을 생성 또는 초기 세팅에 대한 커밋
-Bugfix | 버그 수정에 대한 커밋
-Refactor | 해당 파일의 코드 리팩토링에 대한 커밋
-Fix | 코드 수정에 대한 커밋
-Move | 파일 디렉토리 변경/정리에 대한 커밋
-Del| 파일 또는 기능 삭제에 대한 커밋
-Test | 테스트 코드 작성/수정에 대한 커밋
-Gitfix | gitignore,gitattribute 수정에 대한 커밋
-Comment | 해당 파일의 주석 추가시 커밋
-Init | 프로젝트 생성시 커밋
+[Update]| 해당 파일의 새로운 기능에 대한 커밋
+[Add]| 없던 파일을 생성 또는 초기 세팅에 대한 커밋
+[Bugfix] | 버그 수정에 대한 커밋
+[Refactor] | 해당 파일의 코드 리팩토링에 대한 커밋
+[Fix] | 코드 수정에 대한 커밋
+[Move] | 파일 디렉토리 변경/정리에 대한 커밋
+[Del]| 파일 또는 기능 삭제에 대한 커밋
+[Test] | 테스트 코드 작성/수정에 대한 커밋
+[Gitfix] | gitignore,gitattribute 수정에 대한 커밋
+[Comment] | 해당 파일의 주석 추가시 커밋
+[Init] | 프로젝트 생성시 커밋
 
 ## Code Convention
 ### [Epic Games Code Convention](https://dev.epicgames.com/documentation/ko-kr/unreal-engine/epic-cplusplus-coding-standard-for-unreal-engine)
